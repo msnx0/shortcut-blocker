@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icon.png" width="128" alt="Shortcut Blocker icon">
+<img src="assets/icon.png" width="128" alt="Shortcut Blocker icon">
 
 # Shortcut Blocker
 
@@ -18,7 +18,7 @@
 
 [**⬇ Download**](https://github.com/msnx0/shortcut-blocker/releases/latest) · [Features](#-features) · [How to use](#-how-to-use) · [Polski](#polski)
 
-<img src="screenshot.png" width="720" alt="Shortcut Blocker main window">
+<img src="assets/screenshot.png" width="720" alt="Shortcut Blocker main window">
 
 </div>
 
