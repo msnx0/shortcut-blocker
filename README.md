@@ -7,7 +7,7 @@
 **Block keyboard shortcuts in any Windows app. No scripting.**
 
 <a href="https://github.com/msnx0/shortcut-blocker/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/msnx0/shortcut-blocker?style=for-the-badge&color=c4302b&label=release"></a>
-<a href="https://github.com/msnx0/shortcut-blocker/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/msnx0/shortcut-blocker/total?style=for-the-badge&color=c4302b"></a>
+<a href="https://github.com/msnx0/shortcut-blocker/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/msnx0/shortcut-blocker/total?style=for-the-badge&color=c4302b&v=2"></a>
 <a href="https://buymeacoffee.com/msnx0"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"></a>
 
 <a href="https://github.com/msnx0/shortcut-blocker/releases/latest"><img alt="Platform" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square"></a>
